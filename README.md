@@ -1,6 +1,6 @@
 # RTMON
 
-RTMON measures how quickly an STM32F103 responds to an interrupt and how CPU load and interrupt priority affect that response time.
+RTMON (Real-Time Monitor) measures how quickly an STM32F103 responds to an interrupt and how CPU load and interrupt priority affect that response time.
 
 It compares three modes. The first has no added load. The second adds load and gives the measured interrupt the highest priority. The third keeps the same load but uses the lowest priority. On my board, the average response time was about 0.5 µs in the first two modes. In the third, individual responses took up to 41 µs.
 
